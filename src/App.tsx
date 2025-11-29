@@ -1,8 +1,8 @@
 import './App.css'
-import { TSNEVisualization } from './components/TSNEVisualization'
+import { SpectrumAnalyzer } from './components/stack/SpectrumAnalyzer'
 
 function App() {
-  return <TSNEVisualization />
+  return <SpectrumAnalyzer width={800} height={400} />
 }
 
 export default App
